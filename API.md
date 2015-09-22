@@ -1,4 +1,3 @@
-## API
 Can be accessed via the */api* access path.
 
 ### Users
