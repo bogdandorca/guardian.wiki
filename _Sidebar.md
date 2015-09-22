@@ -1,5 +1,5 @@
 * [Home](https://github.com/bogdandorca/nookie/wiki)
 * [Getting Started](https://github.com/bogdandorca/nookie/wiki/Getting-started)
-* API
+* [API](https://github.com/bogdandorca/nookie/wiki/API)
   * [Users](https://github.com/bogdandorca/nookie/wiki/API---Users)
   * [Stats](https://github.com/bogdandorca/nookie/wiki/API---Stats)
