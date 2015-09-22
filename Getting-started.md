@@ -1,5 +1,3 @@
-## Getting Started
-
 In order to run the app you'll need:
  1. Node ~v4.0.0 - [Download](https://nodejs.org)
  2. Gulp - *npm install -g gulp*
