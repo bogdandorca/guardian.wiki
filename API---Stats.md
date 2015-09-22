@@ -1,5 +1,3 @@
-## Stats
-
 #### /api/stats/users/number
 
 **GET**
