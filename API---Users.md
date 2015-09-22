@@ -1,6 +1,6 @@
 ## Users
 
-#### /users
+#### /api/users
 
 **GET**
 ```
@@ -40,7 +40,7 @@ Cache-Control: no-cache
 ```
 
 
-#### /users/:id
+#### /api/users/:id
 
 **GET**
 ```
@@ -57,7 +57,7 @@ Cache-Control: no-cache
 ```
 
 
-#### /users/search/:input
+#### /api/users/search/:input
 
 **GET**
 ```
