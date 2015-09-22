@@ -1,6 +1,4 @@
-Can be accessed via the */api* access path.
-
-### Users
+## Users
 
 #### /users
 
@@ -64,18 +62,6 @@ Cache-Control: no-cache
 **GET**
 ```
 GET /api/users/search/testuser HTTP/1.1
-Content-Type: application/json
-Cache-Control: no-cache
-```
-
-
-### Stats
-
-#### /stats/users/number
-
-**GET**
-```
-GET /api/stats/users/number HTTP/1.1
 Content-Type: application/json
 Cache-Control: no-cache
 ```
