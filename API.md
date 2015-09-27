@@ -1,3 +1,3 @@
-1. [**Users**](https://github.com/bogdandorca/nookie/wiki/API---Users)
+1. [**Users**](https://github.com/bogdandorca/guardian/wiki/API---Users)
 
-2. [**Stats**](https://github.com/bogdandorca/nookie/wiki/API---Stats)
+2. [**Stats**](https://github.com/bogdandorca/guardian/wiki/API---Stats)
