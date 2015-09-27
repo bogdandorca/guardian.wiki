@@ -16,7 +16,7 @@ Cache-Control: no-cache
 {
     "firstName": "Test",
     "lastName": "User",
-    "email": "test.user@nookie.com",
+    "email": "test.user@guardian.com",
     "password": "secretPass",
     "role": 0
 }
@@ -31,7 +31,7 @@ Cache-Control: no-cache
 {
     "firstName": "Test",
     "lastName": "User",
-    "email": "test.user@nookie.com",
+    "email": "test.user@guardian.com",
     "password": "secretPass",
     "role": 0
 }
